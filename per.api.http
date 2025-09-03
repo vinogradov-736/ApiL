@@ -1,0 +1,6 @@
+@per.api_HostAddress = http://localhost:5188
+
+GET {{per.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
